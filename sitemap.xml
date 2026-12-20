@@ -8,6 +8,12 @@
   </url>
 
   <url>
+    <loc>https://proxigo.eu/services-la-louviere.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
     <loc>https://proxigo.eu/plombier-bruxelles.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
